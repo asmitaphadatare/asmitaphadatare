@@ -1,16 +1,51 @@
-## Hi there 👋
+Hi there, I'm Asmita 👋
+Aspiring AWS DevOps Engineer | Cloud Computing | Automation
 
-<!--
-**asmitaphadatare/asmitaphadatare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm an aspiring AWS DevOps Engineer and passionate about Cloud Computing, Infrastructure Automation, Containerization, and DevOps practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently building my practical knowledge by working on hands-on projects and learning industry-relevant technologies.
+
+🚀 Technical Skills-
+Cloud Platform: Amazon Web Services (AWS)
+Version Control: Git, GitHub
+Infrastructure as Code: Terraform
+Containerization: Docker
+Configuration Management: Ansible
+Container Orchestration: Kubernetes
+CI/CD: Jenkins 
+Monitoring: Prometheus, Grafana   
+
+☁️ AWS Services-
+EC2
+S3
+IAM
+VPC
+EBS
+ELB
+Route53
+SNS
+Secret manager
+KMS
+RDS
+Auto Scaling
+CloudWatch
+
+🛠️ Projects-
+3-tier-student Application
+
+📚 Currently Learning-
+Jenkins CI/CD Pipelines
+Prometheus Monitoring
+Grafana Dashboards
+End-to-End AWS DevOps Projects
+
+🎯 Career Objective-
+My goal is to start my career as an AWS DevOps Engineer, gain real-world experience, and contribute to cloud infrastructure and automation projects.
+
+🤝 Connect With Me
+GitHub: https://github.com/asmitaphadatare
+LinkedIn: www.linkedin.com/in/20asmita
+
+⭐ Thank you for visiting my GitHub profile!
