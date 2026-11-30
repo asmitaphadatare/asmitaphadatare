@@ -1,4 +1,5 @@
 Hi there, I'm Asmita 👋
+
 Aspiring AWS DevOps Engineer | Cloud Computing | Automation
 
 Welcome to my GitHub profile!
@@ -18,34 +19,40 @@ CI/CD: Jenkins
 Monitoring: Prometheus, Grafana   
 
 ☁️ AWS Services-
-EC2
-S3
-IAM
-VPC
-EBS
-ELB
-Route53
-SNS
-Secret manager
-KMS
-RDS
-Auto Scaling
+
+EC2,
+S3,
+IAM,
+VPC,
+EBS,
+ELB,
+Route53,
+SNS,
+Secret manager,
+KMS,
+RDS,
+Auto Scaling,
 CloudWatch
 
 🛠️ Projects-
+
 3-tier-student Application
 
 📚 Currently Learning-
+
 Jenkins CI/CD Pipelines
 Prometheus Monitoring
 Grafana Dashboards
 End-to-End AWS DevOps Projects
 
 🎯 Career Objective-
+
 My goal is to start my career as an AWS DevOps Engineer, gain real-world experience, and contribute to cloud infrastructure and automation projects.
 
 🤝 Connect With Me
+
 GitHub: https://github.com/asmitaphadatare
+
 LinkedIn: www.linkedin.com/in/20asmita
 
 ⭐ Thank you for visiting my GitHub profile!
