@@ -6,7 +6,7 @@ Welcome to my GitHub profile!
 
 I'm an aspiring AWS DevOps Engineer and passionate about Cloud Computing, Infrastructure Automation, Containerization, and DevOps practices.
 
-I am currently building my practical knowledge by working on hands-on projects and learning industry-relevant technologies.
+I have hands-on experience working with AWS services, cloud infrastructure, networking, storage, security, and monitoring. I am continuously improving my skills in DevOps tools and cloud automation through practical learning and projects.
 
 🚀 Technical Skills-
 Cloud Platform: Amazon Web Services (AWS)
@@ -25,7 +25,6 @@ S3,
 IAM,
 VPC,
 EBS,
-ELB,
 Route53,
 SNS,
 Secret manager,
